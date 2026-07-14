@@ -1,0 +1,24 @@
+<html>
+<body>
+    <h1>환율 계산기</h1>
+    <form  method="POST">
+        <select name="from_currency">
+            <option value="USD">미국 달러 (USD)</option>
+            <option value="KRW">한국 원 (KRW)</option>
+            <option value="EUR">유로 (EUR)</option>
+            <option value="JPY">일본 엔 (JPY)</option>
+        </select>
+        <input type="text" name="amount">
+        <button type="submit">변환</button>
+        <select name="to_currency">
+            <option value="USD">미국 달러 (USD)</option>
+            <option value="KRW">한국 원 (KRW)</option>
+            <option value="EUR">유로 (EUR)</option>
+            <option value="JPY">일본 엔 (JPY)</option>
+        </select>
+    </form>
+    {% if result %}
+        <p>{{ result }}</p>
+    {% endif %}
+</body>
+</html>
